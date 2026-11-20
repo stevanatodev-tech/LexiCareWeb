@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendário - LexiCare</title>
+    <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')==='dark'?'dark':'light')}catch(e){}</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="app-page" data-page="calendar">
+    <header class="app-header">
+        <a href="../pages/dashboard.html" class="brand"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="currentColor" stroke-width="2"/><path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>LexiCare</span></a>
+        <nav aria-label="Principal">
+            <ul class="nav-links">
+                <li><a href="../pages/dashboard.html">Início</a></li>
+                <li><a href="../pages/calendar.html" class="active" aria-current="page">Calendário</a></li>
+                <li><a href="../pages/reading.html">Leitura</a></li>
+                <li><a href="../pages/caligraphy.html">Caligrafia</a></li>
+                <li><a href="../pages/notes.html">Anotações</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <span class="user-name" id="welcomeText">Olá, Aluno</span>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema" type="button"><svg id="icon-sun" class="hidden" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg><svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+            <button id="logoutBtn" class="btn-logout-nav" type="button">Sair</button>
+        </div>
+    </header>
+
+    <main class="app-container">
+        <div class="page-head">
+            <div>
+                <h1 class="page-title">Meu <span class="serif-italic">Calendário</span></h1>
+                <p class="page-subtitle">Organize suas tarefas e estudos.</p>
+            </div>
+            <button type="button" class="btn-secondary" id="todayBtn">Hoje</button>
+        </div>
+
+        <div class="cal-layout">
+            <section class="card cal-card">
+                <div class="month-nav">
+                    <button id="prevMonth" type="button" aria-label="Mês anterior">◀</button>
+                    <h2 id="monthYear">Carregando...</h2>
+                    <button id="nextMonth" type="button" aria-label="Próximo mês">▶</button>
+                </div>
+                <div class="weekdays"><span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span></div>
+                <div id="calendarGrid" class="calendar-grid"></div>
+            </section>
+
+            <div class="cal-side">
+                <section class="card tasks-card">
+                    <h2 class="card-title" id="selectedDateTitle">📌 Tarefas de hoje</h2>
+                    <ul id="taskList" class="task-list scroll-y"><li class="empty-state">Nenhuma tarefa para este dia.</li></ul>
+                </section>
+
+                <section class="card form-card">
+                    <h2 class="card-title" id="taskFormTitle">➕ Nova tarefa</h2>
+                    <form id="taskForm" class="task-form">
+                        <div class="input-group full"><input type="text" id="taskTitle" placeholder="Título da tarefa" maxlength="80" required aria-label="Título da tarefa"></div>
+                        <div class="input-group full"><input type="text" id="taskDesc" placeholder="Descrição (opcional)" maxlength="140" aria-label="Descrição"></div>
+                        <div class="input-group"><input type="date" id="taskDate" required aria-label="Data"></div>
+                        <div class="input-group"><input type="time" id="taskTime" required aria-label="Horário"></div>
+                        <div class="color-picker full" role="radiogroup" aria-label="Cor da tarefa">
+                            <label title="Azul"><input type="radio" name="taskColor" value="#2B6CB0" checked><span style="background:#2B6CB0"></span></label>
+                            <label title="Verde"><input type="radio" name="taskColor" value="#38A169"><span style="background:#38A169"></span></label>
+                            <label title="Laranja"><input type="radio" name="taskColor" value="#ED8936"><span style="background:#ED8936"></span></label>
+                            <label title="Vermelho"><input type="radio" name="taskColor" value="#E53E3E"><span style="background:#E53E3E"></span></label>
+                            <label title="Roxo"><input type="radio" name="taskColor" value="#805AD5"><span style="background:#805AD5"></span></label>
+                            <div class="form-actions" style="margin-left:auto">
+                                <button type="button" class="btn-secondary hidden" id="taskCancel">Cancelar</button>
+                                <button type="submit" class="btn-primary" id="taskSubmit">Salvar</button>
+                            </div>
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

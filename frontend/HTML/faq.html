@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | LexiCare</title>
+    <meta name="description" content="Perguntas frequentes sobre o LexiCare.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+    <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+        <svg id="icon-sun" class="hidden" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+
+    <header class="header-floating">
+        <nav class="nav-pill">
+            <a href="../HTML/index.html" class="logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="currentColor" stroke-width="2"/>
+                    <path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                LexiCare
+            </a>
+            <ul class="nav-links">
+                <li><a href="../HTML/index.html">Home</a></li>
+                <li><a href="../HTML/recursos.html">Recursos</a></li>
+                <li><a href="../HTML/sobre.html">Sobre</a></li>
+                <li><a href="../HTML/faq.html" class="active">FAQ</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="../../web-test/pages/login.html" class="btn-text">Entrar</a>
+                <a href="../../web-test/pages/register.html" class="btn-primary">
+                    Começar
+                    <span class="btn-icon">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                    </span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-editorial">
+            <div class="container hero-center">
+                <h1 class="hero-title">
+                    Perguntas <span class="serif-italic">Frequentes</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Transparência e clareza sobre o funcionamento da plataforma.
+                </p>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container faq-container">
+                
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">O uso do LexiCare é realmente gratuito? <span class="icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Sim. Como este é um projeto acadêmico de TCC, não há cobrança. Nosso objetivo é democratizar o acesso à tecnologia assistiva, e o código-fonte está disponível para a comunidade.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">A mesma conta serve para o site e para o aplicativo? <span class="icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Sim! Utilizamos uma API unificada. Os dados criados no aplicativo Android aparecerão no site web (e vice-versa), sem a necessidade de criar duas contas.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">O LexiCare substitui o acompanhamento médico ou psicopedagógico? <span class="icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Não. O LexiCare é uma ferramenta de apoio pedagógico. Ele não realiza diagnósticos e não substitui o trabalho de fonoaudiólogos, psicopedagogos ou outros profissionais especializados.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">Como funciona a avaliação da caligrafia? <span class="icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Na tela de caligrafia, você encontrará uma letra pontilhada. Ao desenhar, o sistema compara a área do seu traço com a área da letra modelo, gerando uma nota em porcentagem para incentivar a prática.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">Os meus dados estão seguros? <span class="icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Sim. As senhas são criptografadas no banco de dados (bcrypt) e a comunicação é protegida por tokens JWT, seguindo os princípios da LGPD.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="brand-sponsors">
+            <div class="container">
+                <p>Apoiado por profissionais e instituições de ensino</p>
+                <div class="sponsor-logos">
+                    <span>ABD</span>
+                    <span>ETEC Sebrae</span>
+                    <span>MEC</span>
+                    <span>OMS</span>
+                    <span>Inclusão Já</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> LexiCare. Projeto de TCC - ETEC Sebrae.</p>
+        </div>
+    </footer>
+    <script src="../JS/script.js"></script>
+</body>
+</html>

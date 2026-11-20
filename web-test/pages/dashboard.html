@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início - LexiCare</title>
+    <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')==='dark'?'dark':'light')}catch(e){}</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="app-page" data-page="dashboard">
+    <header class="app-header">
+        <a href="../pages/dashboard.html" class="brand"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="currentColor" stroke-width="2"/><path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>LexiCare</span></a>
+        <nav aria-label="Principal">
+            <ul class="nav-links">
+                <li><a href="../pages/dashboard.html" class="active" aria-current="page">Início</a></li>
+                <li><a href="../pages/calendar.html">Calendário</a></li>
+                <li><a href="../pages/reading.html">Leitura</a></li>
+                <li><a href="../pages/caligraphy.html">Caligrafia</a></li>
+                <li><a href="../pages/notes.html">Anotações</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <span class="user-name" id="welcomeText">Olá, Aluno</span>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema" type="button"><svg id="icon-sun" class="hidden" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg><svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+            <button id="logoutBtn" class="btn-logout-nav" type="button">Sair</button>
+        </div>
+    </header>
+
+    <main class="app-container">
+        <div class="page-head">
+            <div>
+                <h1 class="page-title">Olá, <span class="serif-italic" id="userNameDisplay">Aluno</span>!</h1>
+                <p class="page-subtitle">Escolha uma atividade para treinar leitura, escrita ou organização.</p>
+            </div>
+            <span class="muted" id="todayCount" style="font-weight:600">Tarefas de hoje: 0</span>
+        </div>
+
+        <div class="quick-actions">
+            <a class="action-card blue" href="../pages/reading.html"><span class="action-icon">📖</span><span class="action-label">Leitura</span><span class="action-hint">4 níveis de exercícios</span></a>
+            <a class="action-card green" href="../pages/caligraphy.html"><span class="action-icon">✏️</span><span class="action-label">Caligrafia</span><span class="action-hint">Trace as letras</span></a>
+            <a class="action-card red" href="../pages/notes.html"><span class="action-icon">📝</span><span class="action-label">Anotações</span><span class="action-hint">Registre suas ideias</span></a>
+            <a class="action-card purple" href="../pages/calendar.html"><span class="action-icon">📅</span><span class="action-label">Calendário</span><span class="action-hint">Organize suas tarefas</span></a>
+        </div>
+
+        <div class="dash-grid">
+            <section class="card">
+                <h2 class="card-title">📌 Tarefas de hoje <a href="../pages/calendar.html" class="serif-italic" style="font-size:.9rem">ver calendário →</a></h2>
+                <ul id="taskList" class="task-list scroll-y"><li class="empty-state">Carregando...</li></ul>
+            </section>
+            <section class="card">
+                <h2 class="card-title">📊 Seu progresso</h2>
+                <div class="stat-list">
+                    <div class="stat"><b id="statReadingCount">--</b><span>Exercícios de leitura</span></div>
+                    <div class="stat"><b id="statReadingBest">--</b><span>Melhor resultado (leitura)</span></div>
+                    <div class="stat"><b id="statCaligCount">--</b><span>Letras praticadas</span></div>
+                    <div class="stat"><b id="statCaligBest">--</b><span>Melhor nota (caligrafia)</span></div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

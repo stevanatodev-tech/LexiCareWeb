@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LexiCare | Plataforma Educativa Inclusiva</title>
+    <meta name="description" content="O LexiCare é a plataforma educativa que auxilia estudantes com dislexia e disgrafia a organizarem seus estudos.">
+    
+    <!-- Fontes: Inter (Sans) e Playfair Display (Serif Italic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+    <!-- Botão de Alternar Tema -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+        <svg id="icon-sun" class="hidden" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+
+    <!-- HEADER FLUTUANTE -->
+    <header class="header-floating">
+        <nav class="nav-pill">
+            <a href="../HTML/index.html" class="logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="currentColor" stroke-width="2"/>
+                    <path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                LexiCare
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="../HTML/index.html" class="active">Home</a></li>
+                <li><a href="../HTML/recursos.html">Recursos</a></li>
+                <li><a href="../HTML/sobre.html">Sobre</a></li>
+                <li><a href="../HTML/faq.html">FAQ</a></li>
+            </ul>
+
+            <div class="nav-cta">
+                <a href="../../web-test/pages/login.html" class="btn-text">Entrar</a>
+                <a href="../../web-test/pages/register.html" class="btn-primary">
+                    Começar
+                    <span class="btn-icon">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                    </span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION (Duas Colunas) -->
+        <section class="hero-editorial">
+            <div class="container hero-grid">
+                <!-- Texto na Esquerda -->
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Aprender com clareza<br>
+                        é um <span class="serif-italic">direito de todos.</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        O LexiCare integra ferramentas de leitura, escrita e organização para estudantes com dislexia e disgrafia, promovendo autonomia sem barreiras.
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <a href="../../web-test/pages/login.html" class="btn-large-primary">
+                            Experimentar a Plataforma
+                            <span class="btn-icon-large">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </span>
+                        </a>
+                        <a href="../HTML/recursos.html" class="btn-secondary-outline">Conhecer os Recursos</a>
+                    </div>
+                </div>
+
+                <!-- Imagem/Visual na Direita -->
+                <div class="hero-visual">
+                    <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M40 100C40 66.8629 66.8629 40 100 40C133.137 40 160 66.8629 160 100C160 133.137 133.137 160 100 160" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+                        <path d="M100 160C80 160 60 140 60 100" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-dasharray="10 10"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECURSOS (Bento Grid Justificado com Ícones) -->
+        <section class="features-section">
+            <div class="container">
+                <h2 class="section-title">Ferramentas que <span class="serif-italic">fazem sentido</span>.</h2>
+                <div class="features-grid-editorial">
+                    
+                    <div class="feature-card-editorial">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        <h3>Calendário Visual</h3>
+                        <p>Organize prazos e rotinas com blocos grandes e cores contrastantes, evitando a poluição visual e facilitando a rotina.</p>
+                    </div>
+
+                    <div class="feature-card-editorial">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                        <h3>Leitura Guiada</h3>
+                        <p>Exercícios progressivos com feedback auditivo e visual imediato. Aprenda no seu ritmo, avançando do básico ao avançado.</p>
+                    </div>
+
+                    <div class="feature-card-editorial">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                        <h3>Prática de Caligrafia</h3>
+                        <p>Traçado guiado que respeita o tempo e a coordenação de cada aluno, com avaliação automática da precisão do traço.</p>
+                    </div>
+
+                    <div class="feature-card-editorial">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                        <h3>Anotações com Voz</h3>
+                        <p>Dite suas ideias, ouça o texto e corrija erros com um clique. O caderno digital que se adapta à sua forma de aprender.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- APOIADORES (Movido para o final, antes do footer) -->
+        <section class="brand-sponsors">
+            <div class="container">
+                <p>Apoiado por profissionais e instituições de ensino</p>
+                <div class="sponsor-logos">
+                    <span>ABD</span>
+                    <span>ETEC Sebrae</span>
+                    <span>MEC</span>
+                    <span>OMS</span>
+                    <span>Inclusão Já</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> LexiCare. Projeto de TCC - ETEC Sebrae.</p>
+        </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>

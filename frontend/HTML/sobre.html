@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós | LexiCare</title>
+    <meta name="description" content="Conheça a história do LexiCare e a equipe de 6 alunos da ETEC Sebrae.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+
+<body>
+
+    <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+        <svg id="icon-sun" class="hidden" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5" />
+            <path
+                d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+        </svg>
+        <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+    </button>
+
+    <header class="header-floating">
+        <nav class="nav-pill">
+            <a href="../HTML/index.html" class="logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z"
+                        stroke="currentColor" stroke-width="2" />
+                    <path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+                LexiCare
+            </a>
+            <ul class="nav-links">
+                <li><a href="../HTML/index.html">Home</a></li>
+                <li><a href="../HTML/recursos.html">Recursos</a></li>
+                <li><a href="../HTML/sobre.html" class="active">Sobre</a></li>
+                <li><a href="../HTML/faq.html">FAQ</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="../../web-test/pages/login.html" class="btn-text">Entrar</a>
+                <a href="../../web-test/pages/register.html" class="btn-primary">
+                    Começar
+                    <span class="btn-icon">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-editorial">
+            <div class="container hero-center">
+                <h1 class="hero-title">
+                    Sobre o <span class="serif-italic">LexiCare</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Conheça a história por trás do projeto e a equipe multidisciplinar que tornou a inclusão digital uma
+                    realidade.
+                </p>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="container about-grid">
+                <div class="about-text">
+                    <h2>Nossa História</h2>
+                    <p>O <strong>LexiCare</strong> é um Trabalho de Conclusão de Curso (TCC) desenvolvido por 6 alunos
+                        do curso Técnico em Desenvolvimento de Sistemas da ETEC Sebrae, sob a orientação do Prof. André
+                        Souza Maia.</p>
+                    <p>O projeto nasceu da percepção de que as ferramentas de tecnologia assistiva disponíveis no
+                        mercado eram fragmentadas e, muitas vezes, inacessíveis. Nosso objetivo foi criar um ecossistema
+                        único, focado nas necessidades reais de estudantes com dislexia e disgrafia, unindo a teoria
+                        acadêmica e o desenvolvimento prático de software.</p>
+                </div>
+                <div class="about-quote">
+                    <blockquote>
+                        "A inclusão não é favor, é um direito. A tecnologia é apenas a ponte para garanti-lo."
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: EQUIPE MULTIDISCIPLINAR (Carrossel de Fotos) -->
+        <section class="team-section">
+            <div class="container">
+                <h2 class="section-title">A Equipe <span class="serif-italic">Multidisciplinar</span></h2>
+
+                <div class="team-carousel">
+
+                    <!-- COLUNA 1: Pilha de Fotos -->
+                    <div class="carousel-photos">
+                        <div class="photo-stack" id="photoStack">
+                            <!-- Preenchido pelo JS -->
+                        </div>
+                    </div>
+
+                    <!-- COLUNA 2: Informações + Navegação -->
+                    <div class="carousel-info">
+                        <div class="info-inner" id="infoContent">
+                            <!-- Preenchido pelo JS -->
+                        </div>
+
+                        <div class="carousel-nav">
+                            <button class="nav-arrow" id="prevBtn" aria-label="Membro anterior">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                                    <polyline points="12 19 5 12 12 5"></polyline>
+                                </svg>
+                            </button>
+                            <button class="nav-arrow" id="nextBtn" aria-label="Próximo membro">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </button>
+                            <span class="carousel-counter" id="counter">01 / 06</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="brand-sponsors">
+            <div class="container">
+                <p>Apoiado por profissionais e instituições de ensino</p>
+                <div class="sponsor-logos">
+                    <span>ABD</span>
+                    <span>ETEC Sebrae</span>
+                    <span>MEC</span>
+                    <span>OMS</span>
+                    <span>Inclusão Já</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> LexiCare. Projeto de TCC - ETEC Sebrae.</p>
+        </div>
+    </footer>
+    <script src="../JS/script.js"></script>
+</body>
+
+</html>
