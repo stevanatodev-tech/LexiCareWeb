@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anotações - LexiCare</title>
+    <title>Leitura - LexiCare</title>
     <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')==='dark'?'dark':'light')}catch(e){}</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../CSS/style-app.css">
+    <link rel="stylesheet" href="../CSS/style-app.css">
 </head>
-<body class="app-page" data-page="notes">
+<body class="app-page" data-page="reading">
     <header class="app-header">
         <a href="../pages-app/dashboard.html" class="brand"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="currentColor" stroke-width="2"/><path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>LexiCare</span></a>
         <nav aria-label="Principal">
             <ul class="nav-links">
                 <li><a href="../pages-app/dashboard.html">Início</a></li>
                 <li><a href="../pages-app/calendar.html">Calendário</a></li>
-                <li><a href="../pages-app/reading.html">Leitura</a></li>
+                <li><a href="../pages-app/reading.html" class="active" aria-current="page">Leitura</a></li>
                 <li><a href="../pages-app/caligraphy.html">Caligrafia</a></li>
-                <li><a href="../pages-app/notes.html" class="active" aria-current="page">Anotações</a></li>
+                <li><a href="../pages-app/notes.html">Anotações</a></li>
             </ul>
         </nav>
         <div class="header-right">
@@ -30,41 +30,39 @@
     <main class="app-container">
         <div class="page-head">
             <div>
-                <h1 class="page-title">Minhas <span class="serif-italic">Anotações</span></h1>
-                <p class="page-subtitle">Registre suas ideias e resumos.</p>
+                <h1 class="page-title">Exercícios de <span class="serif-italic">Leitura</span></h1>
+                <p class="page-subtitle">Pratique no seu ritmo e acompanhe seu progresso.</p>
             </div>
-            <button class="btn-primary" id="newNoteBtn" type="button">➕ Nova</button>
         </div>
 
-        <section class="card notes-card">
-            <div id="notesList" class="notes-list scroll-y"></div>
+        <div class="level-selector">
+            <button type="button" class="level-btn active" data-level="1">Nível 1<small>Letras</small></button>
+            <button type="button" class="level-btn" data-level="2">Nível 2<small>Sílabas</small></button>
+            <button type="button" class="level-btn" data-level="3">Nível 3<small>Palavras</small></button>
+            <button type="button" class="level-btn" data-level="4">Nível 4<small>Frases</small></button>
+        </div>
+
+        <section class="card reading-card">
+            <div class="progress-area">
+                <span id="progressText">Progresso: 0 / 10</span>
+                <div class="progress-bar"><i id="progressFill"></i></div>
+                <span id="scoreText">✅ 0 acertos</span>
+            </div>
+
+            <div id="exerciseArea" class="exercise-area"></div>
+
+            <div class="accessibility-controls">
+                <label>🔤 Tamanho da fonte
+                    <input type="range" id="fontSizeSlider" min="50" max="150" step="10" value="100" aria-label="Tamanho da fonte">
+                    <output id="fontSizeLabel">100%</output>
+                </label>
+                <label>📏 Espaçamento
+                    <input type="range" id="spacingSlider" min="1" max="2" step="0.1" value="1.2" aria-label="Espaçamento entre linhas">
+                    <output id="spacingLabel">1.2</output>
+                </label>
+            </div>
         </section>
-
-        <div class="modal-overlay" id="noteModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h2 id="modalTitle">📝 Nova anotação</h2>
-                    <button class="modal-close" id="closeModalBtn" type="button" aria-label="Fechar">✕</button>
-                </div>
-                <form id="noteForm">
-                    <div class="input-group" style="margin-bottom:12px;">
-                        <label for="noteTitle">Título</label>
-                        <input type="text" id="noteTitle" placeholder="Digite o título" maxlength="80" required>
-                    </div>
-                    <div class="input-group">
-                        <label for="noteContent">Conteúdo</label>
-                        <textarea id="noteContent" rows="6" placeholder="Escreva sua anotação aqui..." required></textarea>
-                    </div>
-                    <input type="hidden" id="editNoteId" value="">
-                    <div class="form-actions">
-                        <button type="button" class="btn-secondary" id="fixBtn" style="margin-right:auto">✨ Corrigir</button>
-                        <button type="button" class="btn-secondary" id="cancelBtn">Cancelar</button>
-                        <button type="submit" class="btn-primary" id="saveNoteBtn">💾 Salvar</button>
-                    </div>
-                </form>
-            </div>
-        </div>
     </main>
-    <script src="../../JS/script-app.js"></script>
+    <script src="../JS/script-app.js"></script>
 </body>
 </html>

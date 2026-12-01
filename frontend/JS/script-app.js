@@ -10,7 +10,7 @@
     // Endereço da API. Se o site for servido pelo próprio backend (porta 3000),
     // usa o mesmo endereço; senão usa o backend local. Para mudar, defina
     // window.LEXICARE_API_URL antes de carregar este script.
-    const API_BASE = window.LEXICARE_API_URL || (location.port === '3000' ? '' : 'lexicare-api.onrender.com');
+  const API_BASE = window.LEXICARE_API_URL || (location.port === '3000' ? '' : 'https://lexicare-api.onrender.com');
 
     // ======================================================================
     // 0. UTILITÁRIOS
